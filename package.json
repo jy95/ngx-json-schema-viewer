@@ -38,7 +38,7 @@
     "@compodoc/compodoc": "^2.0.0",
     "@storybook/addon-docs": "^11.0.7",
     "@storybook/addon-links": "^11.0.7",
-    "@storybook/addon-styling-webpack": "^3.0.3",
+    "@storybook/addon-styling-webpack": "^3.0.4",
     "@storybook/angular": "^11.0.7",
     "karma": "~6.4.3",
     "karma-chrome-launcher": "~3.2.0",
