@@ -46,7 +46,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.3.0",
     "ng-packagr": "~22.3.0",
-    "sass": "^1.108.2",
+    "sass": "^2.1.0",
     "storybook": "^11.0.7",
     "typescript": ">=6.0 <6.1"
   }
